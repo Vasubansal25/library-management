@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Book</title>
+       <link rel="stylesheet" href="../stylesheets/style.css">
+</head>
+
+<body>
+
+<div class="nav-right">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="searchBook.html">Search</a>
+    <a href="issueBook.html">Issue</a>
+    <a href="returnBook.html">Return</a>
+    <a href="addBook.html">Add Book</a>
+
+    <!-- LOGOUT BUTTON -->
+    <button onclick="logout()" class="btn-red logout-btn">Logout</button>
+</div>
+
+<div class="page">
+    <div class="card">
+
+        <h2>Update Book</h2>
+
+        <form onsubmit="return updateBook(event)">
+            
+            <label for="name">Book Name</label>
+            <input type="text" id="name" placeholder="Enter Book Name" required autofocus>
+
+            <label for="author">New Author</label>
+            <input type="text" id="author" placeholder="Enter New Author" required>
+
+            <button type="submit">Update Book</button>
+        </form>
+
+        <p id="error" class="error"></p>
+
+    </div>
+</div>
+
+<script src="../js/main.js"></script>
+
+</body>
+</html>

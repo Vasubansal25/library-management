@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Membership</title>
+       <link rel="stylesheet" href="../stylesheets/style.css">
+</head>
+
+<body>
+<div class="nav-right">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="searchBook.html">Search</a>
+    <a href="issueBook.html">Issue</a>
+    <a href="returnBook.html">Return</a>
+    <a href="addBook.html">Add Book</a>
+
+    <!-- LOGOUT BUTTON -->
+    <button onclick="logout()" class="btn-red logout-btn">Logout</button>
+</div>
+
+<div class="page">
+    <div class="card">
+
+        <h2>Add Membership</h2>
+
+        <form onsubmit="return addMembership(event)">
+
+            <input type="text" id="name" placeholder="Name" required>
+
+            <label>Duration:</label><br>
+            <input type="radio" name="duration" value="6" checked> 6 Months
+            <input type="radio" name="duration" value="12"> 1 Year
+            <input type="radio" name="duration" value="24"> 2 Years
+
+            <br><br>
+
+            <button type="submit">Add Membership</button>
+        </form>
+
+        <p id="error" class="error"></p>
+
+    </div>
+</div>
+
+<script src="../js/main.js"></script>
+
+</body>
+</html>

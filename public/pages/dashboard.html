@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="../stylesheets/style.css">
+</head>
+
+<body>
+<div class="nav-right">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="searchBook.html">Search</a>
+    <a href="issueBook.html">Issue</a>
+    <a href="returnBook.html">Return</a>
+    <a href="addBook.html">Add Book</a>
+
+    <!-- LOGOUT BUTTON -->
+    <button onclick="logout()" class="btn-red logout-btn">Logout</button>
+</div>
+
+<div class="page">
+    <div class="card dashboard-card">
+
+        <h2>📊 Dashboard</h2>
+
+        <!-- ADMIN -->
+        <div id="adminSection">
+            <h3>Maintenance</h3>
+
+            <div class="grid">
+                <a href="addBook.html" class="dash-card">➕ Add Book</a>
+                <a href="userManagement.html" class="dash-card">👤 User Management</a>
+            </div>
+        </div>
+
+        <!-- TRANSACTIONS -->
+        <h3>Transactions</h3>
+
+        <div class="grid">
+            <a href="searchBook.html" class="dash-card">🔍 Search Book</a>
+            <a href="issueBook.html" class="dash-card">📖 Issue Book</a>
+            <a href="returnBook.html" class="dash-card">🔄 Return Book</a>
+        </div>
+
+    </div>
+</div>
+
+<script>
+let role = localStorage.getItem("role");
+if (role !== "admin") {
+    document.getElementById("adminSection").style.display = "none";
+}
+</script>
+
+</body>
+</html>

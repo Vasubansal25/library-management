@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Management</title>
+        <link rel="stylesheet" href="../stylesheets/style.css">
+</head>
+
+<body>
+
+<div class="nav-right">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="searchBook.html">Search</a>
+    <a href="issueBook.html">Issue</a>
+    <a href="returnBook.html">Return</a>
+    <a href="addBook.html">Add Book</a>
+
+    <!-- LOGOUT BUTTON -->
+    <button onclick="logout()" class="btn-red logout-btn">Logout</button>
+</div>
+
+<div class="page">
+    <div class="card">
+
+        <h2>User Management</h2>
+
+        <form onsubmit="return manageUser(event)">
+
+            <label>User Type</label>
+            <div class="radio-group">
+                <label><input type="radio" name="type" value="new" checked onchange="toggleUserMode()"> New User</label>
+                <label><input type="radio" name="type" value="existing" onchange="toggleUserMode()"> Existing User</label>
+            </div>
+
+            <label>Name</label>
+            <input type="text" id="name" placeholder="Enter Name" required>
+
+            <!-- EXTRA FIELD (ONLY FOR EXISTING USER) -->
+            <div id="extraField" style="display:none;">
+                <label>Update Info</label>
+                <input type="text" id="updateField" placeholder="Enter updated info">
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <p id="message"></p>
+
+    </div>
+</div>
+
+<script src="../js/main.js"></script>
+
+<script>
+// Toggle UI based on selection
+function toggleUserMode() {
+    let type = document.querySelector('input[name="type"]:checked').value;
+    let extra = document.getElementById("extraField");
+
+    if (type === "existing") {
+        extra.style.display = "block";
+    } else {
+        extra.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>

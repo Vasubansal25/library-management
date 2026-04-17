@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+<div class="nav-right">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="searchBook.html">Search</a>
+    <a href="issueBook.html">Issue</a>
+    <a href="returnBook.html">Return</a>
+    <a href="addBook.html">Add Book</a>
+
+    <!-- LOGOUT BUTTON -->
+    <button onclick="logout()" class="btn-red logout-btn">Logout</button>
+</div>
+<h2>Update Book</h2>
+    <link rel="stylesheet" href="../stylesheets/style.css">
+
+<form onsubmit="return updateBook(event)">
+    
+    <input type="text" id="name" placeholder="Book Name" required><br><br>
+    <input type="text" id="author" placeholder="New Author" required><br><br>
+
+    <button type="submit">Update</button>
+</form>
+
+<p id="error"></p>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

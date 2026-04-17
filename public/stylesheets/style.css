@@ -1,0 +1,255 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #3b82f6, #1e293b);
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0f172a;
+    padding: 15px 30px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.nav-left {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+}
+
+.nav-right a {
+    color: #cbd5e1;
+    margin-left: 15px;
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.nav-right a:hover {
+    background: #1e293b;
+    color: white;
+}
+
+/* PAGE */
+.page {
+    display: flex;
+    justify-content: center;
+    padding: 40px 15px;
+}
+
+/* CARD */
+.card {
+    width: 100%;
+    max-width: 600px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #2563eb;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* LOGIN PAGE FIX */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #2563eb;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* HEADINGS */
+h2 {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+/* LABEL */
+label {
+    font-weight: 500;
+    display: block;
+    margin-top: 10px;
+}
+
+/* INPUTS */
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    transition: 0.2s;
+}
+
+input:focus, textarea:focus {
+    border-color: #2563eb;
+    outline: none;
+    box-shadow: 0 0 6px rgba(37, 99, 235, 0.4);
+}
+
+/* BUTTON BASE */
+button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    font-size: 14px;
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: black;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* FULL WIDTH BUTTON (ONLY WHERE NEEDED) */
+.full-btn {
+    width: 100%;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    background: #fbbf24;
+    transform: translateY(-2px);
+}
+
+/* BUTTON VARIANTS */
+.btn-green {
+    background: linear-gradient(135deg, #22c55e, #15803d);
+    color: white;
+}
+
+.btn-red {
+    background: linear-gradient(135deg, #ef4444, #b91c1c);
+    color: white;
+}
+
+.btn-blue {
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+    color: white;
+}
+
+/* LOGOUT BUTTON */
+.logout-btn {
+    margin-left: 15px;
+    width: auto;
+    padding: 6px 12px;
+}
+
+/* TABLE */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border: 2px solid #2563eb;
+}
+
+.table th {
+    background: #2563eb;
+    color: white;
+    padding: 10px;
+}
+
+.table td {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: center;
+}
+
+.table tr:hover {
+    background: #f1f5f9;
+}
+
+/* ERROR */
+.error {
+    color: red;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* SUCCESS */
+.success {
+    color: green;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* DASHBOARD CARDS */
+.dash-card {
+    display: block;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    background: #f8fafc;
+    border: 2px solid #e2e8f0;
+    text-decoration: none;
+    color: #1e293b;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.dash-card:hover {
+    background: #e0f2fe;
+    border-color: #2563eb;
+    transform: translateY(-3px);
+}
+
+/* REMOVE OLD CONFLICT */
+.grid .card {
+    all: unset;
+}
+
+/* RADIO */
+.radio-box {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+/* ANIMATION */
+.card, .login-card {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

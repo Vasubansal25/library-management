@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pay Fine</title>
+      <link rel="stylesheet" href="../stylesheets/style.css">
+</head>
+
+<body>
+
+<div class="nav-right">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="searchBook.html">Search</a>
+    <a href="issueBook.html">Issue</a>
+    <a href="returnBook.html">Return</a>
+    <a href="addBook.html">Add Book</a>
+
+    <!-- LOGOUT BUTTON -->
+    <button onclick="logout()" class="btn-red logout-btn">Logout</button>
+</div>
+
+<div class="page">
+    <div class="card">
+
+        <h2>Pay Fine</h2>
+
+        <p id="details"></p>
+
+        <label>
+            <input type="checkbox" id="finePaid"> Fine Paid
+        </label>
+
+        <textarea id="remarks" placeholder="Remarks"></textarea>
+
+        <button onclick="payFine()">Confirm</button>
+
+        <p id="error" class="error"></p>
+
+    </div>
+</div>
+
+<script src="../js/main.js"></script>
+
+</body>
+</html>

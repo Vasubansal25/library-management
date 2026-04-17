@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Book</title>
+    <link rel="stylesheet" href="../stylesheets/style.css">
+</head>
+
+<body>
+
+<div class="nav-right">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="searchBook.html">Search</a>
+    <a href="issueBook.html">Issue</a>
+    <a href="returnBook.html">Return</a>
+    <a href="addBook.html">Add Book</a>
+
+    <!-- LOGOUT BUTTON -->
+    <button onclick="logout()" class="btn-red logout-btn">Logout</button>
+</div>
+</div>
+
+<div class="page">
+    <div class="card">
+
+        <h2>Add Book</h2>
+
+        <form onsubmit="return addBook(event)">
+            
+            <label>Type:</label><br>
+            <input type="radio" name="type" value="book" checked> Book
+            <br><br>
+
+            <input type="text" id="name" placeholder="Book Name" required>
+            <input type="text" id="author" placeholder="Author" required>
+
+            <button type="submit">Add</button>
+        </form>
+
+        <p id="error" class="error"></p>
+
+    </div>
+</div>
+
+<script src="../js/main.js"></script>
+
+</body>
+</html>
